@@ -12,4 +12,5 @@ func _on_mouse_entered() -> void:
 	tween.tween_method(set_outline_thickness, 3.0, 9.0, 0.08)
 
 func _on_mouse_exited() -> void:
-	canvas_group.material.set_shader_parameter("line_thickness", 6.0)
+	var tween := create_tween()
+	tween.tween_method(set_outline_thickness, 9.0, 3.0, 0.08)
